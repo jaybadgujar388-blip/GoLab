@@ -1,0 +1,277 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f3f6fb;
+    color: #111;
+}
+
+/* ================= COMMON ================= */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    color: #1f2937;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    background: #1e3a8a;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+}
+
+.nav-right {
+    display: flex;
+    gap: 16px;
+}
+
+.nav-right a {
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-right a:hover,
+.nav-right a.active {
+    background: rgba(255,255,255,0.2);
+}
+
+.nav-right .logout {
+    background: #dc2626;
+}
+
+.nav-right .logout:hover {
+    background: #b91c1c;
+}
+
+/* ================= AUTH (LOGIN / REGISTER) ================= */
+.auth-box {
+    max-width: 420px;
+    margin: 90px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-box input,
+.auth-box select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+.auth-box input:focus,
+.auth-box select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.login-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+}
+
+.btn.blue { background: #2563eb; }
+.btn.green { background: #16a34a; }
+.btn.red { background: #dc2626; }
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.card p {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* ================= LAB LIST ================= */
+.lab-card {
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+    transition: 0.2s;
+}
+
+.lab-card:hover {
+    box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.lab-info h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.lab-info p {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.lab-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* ================= FORMS ================= */
+.form-box {
+    max-width: 500px;
+    margin: 60px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* ================= TEST SELECTION GRID ================= */
+.test-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px 30px;
+    margin-top: 15px;
+    max-width: 1000px;
+}
+
+.test-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.test-row input {
+    width: 15px;
+    height: 15px;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .test-columns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .test-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .test-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= BOOKINGS ================= */
+.booking-card {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 5px solid #2563eb;
+    margin-bottom: 14px;
+}
+
+/* ================= UTIL ================= */
+.center {
+    text-align: center;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    font-weight: 500;
+}

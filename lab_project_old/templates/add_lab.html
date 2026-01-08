@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Lab</title>
+</head>
+<body>
+
+<h2>Add Lab</h2>
+
+<form method="post">
+    <input type="text" name="name" placeholder="Lab Name" required><br><br>
+    <input type="text" name="address" placeholder="Address" required><br><br>
+
+    <h3>Select Tests</h3>
+
+    {% for test in tests %}
+        <label>
+            <input type="checkbox" name="tests" value="{{ test[0] }}">
+            {{ test[1] }}
+        </label><br>
+    {% endfor %}
+
+    <br>
+    <button>Add Lab</button>
+</form>
+
+<a href="/admin/home">Back</a>
+
+</body>
+</html>

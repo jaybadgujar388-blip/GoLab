@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Patient Dashboard{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <h2>Patient Dashboard</h2>
+    <p class="subtitle">Book tests at available labs</p>
+
+    <div class="dashboard-cards">
+        <div class="card">
+            <h3>View Labs</h3>
+            <p>Browse available labs and book tests</p>
+            <a href="/labs" class="btn blue">View Labs</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

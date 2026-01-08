@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Lab System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="nav-left">
+        <span class="logo">Admin Panel</span>
+    </div>
+
+    <div class="nav-right">
+        <a href="/admin/home" class="active">Home</a>
+
+        <div class="dropdown">
+            <button class="dropbtn">Labs ▾</button>
+            <div class="dropdown-content">
+                <a href="/labs">View Labs</a>
+                <a href="/add_lab">Add Lab</a>
+            </div>
+        </div>
+
+        <a href="/bookings">Bookings</a>
+        <a href="/logout" class="logout">Logout</a>
+    </div>
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="dashboard">
+
+    <h1>Welcome to Lab Management System</h1>
+    <p class="subtitle">Manage labs, tests, and bookings efficiently</p>
+
+    <!-- DASHBOARD CARDS -->
+    <div class="dashboard-cards">
+
+        <div class="card">
+            <h3>🏥 Labs</h3>
+            <p>View and manage all registered laboratories.</p>
+            <a href="/labs" class="btn">View Labs</a>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Tests</h3>
+            <p>Manage available medical tests and categories.</p>
+            <a href="/add_lab" class="btn">Add / Assign Tests</a>
+        </div>
+
+        <div class="card">
+            <h3>📋 Bookings</h3>
+            <p>View patient bookings and test details.</p>
+            <a href="/bookings" class="btn">View Bookings</a>
+        </div>
+
+        <div class="card">
+            <h3>⚙️ Admin</h3>
+            <p>Manage system configuration & access.</p>
+            <a href="/admin" class="btn">Admin Panel</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    
+    <div class="page-box">
+    <h2>Available Tests</h2>
+
+    {% for t in tests %}
+        <div class="lab-card">
+            <div class="lab-info">
+                <b>{{ t[1] }}</b>
+                <p>₹ {{ t[2] }}</p>
+            </div>
+        </div>
+    {% endfor %}
+
+    <a class="back-link" href="/home">← Back</a>
+</div>
+</body>
+</html>

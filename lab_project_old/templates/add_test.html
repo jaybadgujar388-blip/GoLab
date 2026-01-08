@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="form-box">
+    <h2>Add Test</h2>
+
+    <form method="post">
+        <input type="text" name="name" placeholder="Test Name" required>
+        <input type="number" name="price" placeholder="Price" required>
+
+        <button type="submit">Add Test</button>
+    </form>
+
+    <a class="back-link" href="/tests">← Back</a>
+</div>
+</body>
+</html>

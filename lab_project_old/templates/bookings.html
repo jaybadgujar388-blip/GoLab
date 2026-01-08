@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Bookings{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>All Bookings</h2>
+
+    {% for b in bookings %}
+    <div class="booking-card">
+        <strong>Lab:</strong> {{ b[1] }} <br>
+        <strong>Patient:</strong> {{ b[2] }} <br>
+        <strong>Phone:</strong> {{ b[3] }} <br>
+        <strong>Date:</strong> {{ b[4] }} <br>
+        <strong>Tests:</strong> {{ b[5] }}
+    </div>
+    {% endfor %}
+
+    <a href="/admin/home" class="back-link">Back</a>
+</div>
+{% endblock %}

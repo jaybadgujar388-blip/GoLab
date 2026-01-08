@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Labs</title>
+</head>
+<body>
+
+<h2>Available Labs</h2>
+
+{% for lab in labs %}
+<div style="border:1px solid #ccc; padding:10px; margin:10px;">
+    <b>{{ lab.name }}</b><br>
+    {{ lab.address }}
+
+    <h4>Tests:</h4>
+    <ul>
+        {% for t in lab.tests %}
+        <li>{{ t }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/book/{{ lab.id }}">Book</a>
+</div>
+{% endfor %}
+
+<a href="/admin/home">Back</a>
+
+</body>
+</html>

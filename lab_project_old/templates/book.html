@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Book Test{% endblock %}
+
+{% block content %}
+<div class="form-box">
+    <h2>Book Tests - {{ lab[1] }}</h2>
+
+    <form method="post">
+        <input type="text" name="patient_name" placeholder="Patient Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <input type="date" name="booking_date" required>
+
+        <h3>Select Tests</h3>
+
+        <div class="test-columns">
+            {% for t in tests %}
+            <label class="test-row">
+                <input type="checkbox" name="tests" value="{{ t[1] }}">
+                {{ t[1] }}
+            </label>
+            {% endfor %}
+        </div>
+
+        <button type="submit" class="btn blue">Confirm Booking</button>
+    </form>
+
+    <a href="/labs" class="back-link">Back</a>
+</div>
+{% endblock %}
